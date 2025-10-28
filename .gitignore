@@ -1,0 +1,6 @@
+# Pastas de compilação
+out/
+bin/
+
+# Configurações do VS Code
+.vscode/
